@@ -1,0 +1,12 @@
+[package]
+name = "async-http"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+futures = "0.3.31"
+
+
+[dependencies.async-std]
+version = "1.13.0"
+features = ["attributes"]
